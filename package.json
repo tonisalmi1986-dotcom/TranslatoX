@@ -1,0 +1,30 @@
+{
+  "name": "translatox",
+  "private": true,
+  "workspaces": [
+    "apps/web",
+    "apps/android",
+    "packages/shared"
+  ],
+  "engines": {
+    "node": ">=20.19.0",
+    "npm": ">=10.0.0"
+  },
+  "devDependencies": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "scripts": {
+    "dev:web": "npm run dev --workspace @translatox/web",
+    "dev:android": "npm run start --workspace @translatox/android",
+    "build:web": "npm run build --workspace @translatox/web",
+    "android:build:preview": "npm run build:preview --workspace @translatox/android",
+    "test": "npm run test --workspace @translatox/shared && npm run test --workspace @translatox/web"
+  },
+  "allowScripts": {
+    "esbuild": true
+  },
+  "optionalDependencies": {
+    "@rollup/rollup-linux-x64-gnu": "^4.69.1"
+  }
+}
