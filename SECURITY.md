@@ -3,6 +3,11 @@
 TranslatoX is an early-stage project. Do not use it to store or send sensitive
 personal, medical, financial, or authentication information.
 
+## Supported versions
+
+TranslatoX has not published a release yet. This policy applies to the current
+development branch; no released-version support schedule has been established.
+
 ## Reporting a vulnerability
 
 Please report suspected security vulnerabilities privately to
