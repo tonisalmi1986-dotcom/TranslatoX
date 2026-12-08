@@ -1,0 +1,15 @@
+instructions: |
+  Use the npm workspaces from the repository root.
+  Keep OpenAI, Resend, and Supabase service-role credentials out of browser code,
+  public environment variables, and source control. The Supabase anon key is
+  only safe to expose when row-level security is enabled.
+  Review database migrations before applying them to a linked remote project.
+scripts:
+  - name: Run tests
+    command: npm test
+  - name: Build web app
+    command: npm run build:web
+  - name: Start web app
+    command: npm run dev:web
+server_ready_pattern: '(?i)Local:\s+(https?://\S+)'
+auto_open_in_browser: true

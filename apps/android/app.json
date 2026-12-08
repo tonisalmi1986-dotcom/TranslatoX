@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "TranslatoX",
+    "slug": "translatox",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.translatox.mobile",
+      "versionCode": 1,
+      "edgeToEdgeEnabled": true,
+      "permissions": ["android.permission.RECORD_AUDIO"],
+      "adaptiveIcon": {
+        "backgroundColor": "#244E9B"
+      }
+    },
+    "plugins": [
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow TranslatoX to listen while you explicitly start a conversation session.",
+          "speechRecognitionPermission": "Allow TranslatoX to transcribe speech during an active conversation session."
+        }
+      ]
+    ]
+  }
+}
